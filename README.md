@@ -92,4 +92,4 @@ Este proyecto tiene fines educativos/académicos y **no debe usarse como herrami
 
 ## Licencia
 
-MIT (puedes reemplazar esta sección si prefieres otra licencia).
+MIT.
